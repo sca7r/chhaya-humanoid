@@ -57,9 +57,7 @@ trusted. The full story, with videos of each stage, is in [`docs/JOURNEY.md`](do
 | 3S LiPo, 11.1 V, 2200 mAh, XT60 | 1 | roughly an hour of walking (estimate) |
 | Printed parts, PLA or PETG | 34 | [`hardware/print/`](hardware/print/); the servos themselves are the frame |
 
-The full bill of materials, with suppliers and prices, is in [`hardware/bom/`](hardware/bom/). Chhaya costs
-about ₹58,860 with a Raspberry Pi 5, most of it the 20 servos. Cheaper options are in the
-[BOM](hardware/bom/README.md#cheaper-options).
+The full bill of materials is in [`hardware/bom/`](hardware/bom/).
 
 | Specification | Value |
 |---|---|
