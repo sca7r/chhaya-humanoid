@@ -5,8 +5,8 @@
 [![Hardware: CERN-OHL-P-2.0](https://img.shields.io/badge/hardware-CERN--OHL--P--2.0-green.svg)](hardware/LICENSE)
 
 **Chhaya is a small humanoid you can print at home.** It stands 54 cm tall, moves on 20 servos, grips with
-two claws and carries sensors in a halo-shaped head. It learned to walk on its own, in simulation, by trial
-and error: one neural network drives all 20 of its joints, 50 times a second.
+two claws and carries sensors in a halo-shaped head. It learned to walk on its own, by trial
+and error: first in simulation, then for real. One neural network drives all 20 of its joints, 50 times a second.
 
 *Chhaya* is Hindi for shadow. Tap the floor and it follows you around.
 
@@ -81,7 +81,7 @@ checks, rerun whenever a dimension changes.
 4. **Try it in simulation.** No robot or GPU is needed. See [Run in simulation](#run-in-simulation).
 5. **Train or fine-tune a policy.** Any recent NVIDIA GPU works, a laptop RTX 3060 included. See
    [Teach Chhaya yourself](#teach-chhaya-yourself).
-6. **Deploy to the robot.** The Raspberry Pi runtime is next (see [Where Chhaya is today](#where-chhaya-is-today)).
+6. **Deploy to the robot.** The Raspberry Pi runtime is not in this repo yet (see [Where Chhaya is today](#where-chhaya-is-today)).
 
 ## Run in simulation
 
@@ -197,12 +197,12 @@ chhaya/
 |---|---|
 | CAD, print files, URDF | done, all automatic checks pass |
 | Simulation model | done, physics checks pass ([`docs/physics/`](docs/physics/)) |
-| Walking | learned in simulation ([what it can do](#what-chhaya-can-do)), checked in MuJoCo |
+| Physical build | built: it stands, walks and withstands gentle pushes |
+| Walking | learned in simulation, checked in MuJoCo ([what it can do](#what-chhaya-can-do)) |
 | Turning | turns at about 60% of the asked-for rate on the spot. Being improved |
 | Hip servos | work hard while walking (about 1.15 N·m RMS, above the continuous rating). Being reduced |
 | Getting up | a get-up policy for the whole robot (arms included) is being trained for the next release |
-| Physical build | Chhaya has not been built yet |
-| On-robot software | the runtime for the Raspberry Pi 5 (20 servos, IMU, claws) is next |
+| On-robot software | the runtime for the Raspberry Pi 5 (20 servos, IMU, claws) is not in this repo yet |
 
 ## Contributing
 

@@ -1,13 +1,13 @@
 # Chhaya hardware
 
-**Open hardware for a small 20-servo humanoid that learns to walk in simulation.**
+**Open hardware for a small 20-servo humanoid that walks.**
 CAD, print files, bill of materials, power PCB, robot description (URDF) and build guide.
 
 <p align="center">
   <img src="media/chhaya/overview.png" alt="Chhaya" width="90%"/>
 </p>
 
-The picture is a render of the model: Chhaya has not been built yet.
+The picture is a render of the model.
 
 ---
 
