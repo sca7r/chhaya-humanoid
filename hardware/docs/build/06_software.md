@@ -11,12 +11,12 @@ Flash Raspberry Pi OS (64-bit, Lite is enough) with Raspberry Pi Imager. Then:
 
 ## 2. The runtime
 
-Chhaya's on-robot runtime is **not written yet**. It will read the exported policy bundle (`policy.onnx` +
-`deploy_config.json`), talk to the 20 servos over the bus and the BNO055 over I2C, drive the claws, and run
+Chhaya's on-robot runtime is **not in this repo yet**. It reads the exported policy bundle (`policy.onnx` +
+`deploy_config.json`), talks to the 20 servos over the bus and the BNO055 over I2C, drives the claws, and runs
 the policy at 50 Hz. This page will cover installing it, calibration ([02](02_servo_setup.md#3-calibrate-after-assembly)),
 and the first power-on.
 
-## 3. First power-on, when the runtime exists
+## 3. First power-on, with the runtime installed
 
 1. Hang the robot (or hold it) with the feet off the ground for every first test.
 2. Check that all 20 servos report position, voltage and temperature, and calibrate.

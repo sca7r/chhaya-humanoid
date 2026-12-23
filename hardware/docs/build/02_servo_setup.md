@@ -37,7 +37,7 @@ has travel on both sides. The calibration in step 3 takes care of the exact offs
 Each joint needs two numbers: its zero (the servo position at the joint's URDF zero) and its direction sign.
 The policy works relative to the standing pose, so an error here shifts every observation and command.
 Calibrate with the robot hanging and the torques off, and again whenever you reseat a horn. The on-robot
-runtime for Chhaya, which does this step, is not written yet (step 06).
+runtime for Chhaya, which does this step, is not in this repo yet (step 06).
 
 ## 4. PID
 

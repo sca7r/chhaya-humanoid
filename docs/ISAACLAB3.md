@@ -111,7 +111,7 @@ What else changed:
 | Item | State |
 |---|---|
 | `src/isaaclab/check_actuator.py`, `jitter_probe.py`, `make_fall_bank.py`, `profile_train.py`, `record_reel.py`, `teleop.py` | still use the Isaac Lab 2.x launcher; they will not start |
-| On-robot runtime | not written yet for the 20-joint policy |
+| On-robot runtime | not in this repo yet |
 | Video recording during training | removed; use `play.py --viz` |
 
 ## Known differences from the PhysX version

@@ -196,7 +196,7 @@ chhaya/
 | CAD, print files, URDF | done, all automatic checks pass |
 | Simulation model | done, physics checks pass ([`docs/physics/`](docs/physics/)) |
 | Physical build | built: it stands, walks and withstands gentle pushes |
-| Walking | learned in simulation, checked in MuJoCo ([what it can do](#what-chhaya-can-do)) |
+| Walking | learned in simulation, checked in MuJoCo, and walking on the real robot ([what it can do](#what-chhaya-can-do)) |
 | Turning | turns at about 60% of the asked-for rate on the spot. Being improved |
 | Hip servos | work hard while walking (about 1.15 N·m RMS, above the continuous rating). Being reduced |
 | Getting up | a get-up policy for the whole robot (arms included) is being trained for the next release |

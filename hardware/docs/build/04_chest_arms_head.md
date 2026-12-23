@@ -50,7 +50,7 @@ scripted; the walking policy doesn't know about them.
 ## Software
 
 The policy commands all 20 bus servos; the claws are scripted on top. The on-robot runtime that does
-this is **not written yet** ([06](06_software.md)).
+this is **not in this repo yet** ([06](06_software.md)).
 
 ## Check
 
