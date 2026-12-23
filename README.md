@@ -120,10 +120,12 @@ retraining.
 | Input | How it works | Status |
 |---|---|---|
 | Tap a spot | tap the floor: Chhaya turns, walks there and stops | available in the browser demo |
-| Keyboard and buttons | arrow keys walk and turn, `,` `.` step sideways, `Space` stops; the same on on-screen buttons | available in the browser demo |
+| Follow me | Chhaya walks after your finger or mouse | available in the browser demo |
+| Steer | hold an arrow key or an on-screen button to walk and turn, `,` `.` to step sideways; let go and it stops | available in the browser demo |
 
 The browser demo is `web/`: MuJoCo compiled to WebAssembly, the policy in onnxruntime-web and the same servo
-model, observation and action map as the MuJoCo check (`web/sim.mjs`). To refresh it with a new policy:
+model, observation and action map as the MuJoCo check (`web/sim.mjs`). `web/app.mjs` is the page, `web/room.mjs` the
+room around Chhaya. How the page is designed, and why: [`docs/DEMO.md`](docs/DEMO.md). To refresh it with a new policy:
 
 ```bash
 cd training
