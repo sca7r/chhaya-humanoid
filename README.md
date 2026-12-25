@@ -15,7 +15,9 @@ and error: first in simulation, then for real. One neural network drives all 20 
   <img src="docs/media/crowd.gif" alt="Sixteen copies of Chhaya walking with random commands" width="49%"/>
 </p>
 <p align="center">
-  <img src="docs/media/four_views.png" alt="Chhaya mid-stride from the front, side, back and an isometric view" width="90%"/>
+  <img src="docs/media/chhaya.webp" alt="Chhaya standing, seen from the front" width="32%">
+  <img src="docs/media/chhaya_walk.webp" alt="Chhaya in the middle of a step" width="32%">
+  <img src="docs/media/chhaya_back.webp" alt="Chhaya from behind" width="32%">
 </p>
 
 **[Walk Chhaya in your browser](https://sca7r.github.io/chhaya-humanoid/)**: the same brain, running on your
